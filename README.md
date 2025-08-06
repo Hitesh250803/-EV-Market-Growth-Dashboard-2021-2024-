@@ -1,7 +1,6 @@
-🚗 EV Market Growth Dashboard (2021–2024)
 
  📌 Project Title:
-E🚗 EV Market Growth Insights (2021–2024)
+    EV Market Growth Insights (2021–2024)
 
 🧩 Problem Statement:
 With the growing interest in Electric Vehicles (EVs), there’s a need to analyze sales trends and identify top-performing manufacturers over recent years. This dashboard provides insights into India’s EV market from 2021 to 2024 using real-world structured data.
